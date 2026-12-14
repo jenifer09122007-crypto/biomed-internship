@@ -65,3 +65,5 @@ So the goal is not to remove everything. The goal is to remove noise while prote
 ## Conclusion
 
 Different noises need different filters. A notch filter removes 50 Hz mains noise, and a 0.5 to 40 Hz band-pass filter removes baseline wander and muscle noise while keeping the ECG useful for monitoring.
+
+
