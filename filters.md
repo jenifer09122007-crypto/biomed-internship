@@ -46,8 +46,7 @@ notched = filtfilt(b, a, noisy)
 # Band-pass filter 0.5-40 Hz
 sos = butter(4, [0.5, 40], btype='bandpass', fs=fs, output='sos')
 filtered = sosfiltfilt(sos, notched)
-
-
+```
 ## 5. Result
 
 ![Filters before and after](filters_before_after.png)
