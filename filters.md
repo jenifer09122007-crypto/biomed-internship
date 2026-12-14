@@ -46,3 +46,22 @@ notched = filtfilt(b, a, noisy)
 # Band-pass filter 0.5-40 Hz
 sos = butter(4, [0.5, 40], btype='bandpass', fs=fs, output='sos')
 filtered = sosfiltfilt(sos, notched)
+
+
+## 5. Result
+
+![Filters before and after](filters_before_after.png)
+
+Before filtering, the ECG was shifted up and down by baseline wander, thick with 50 Hz mains noise, and shaky with muscle noise. In the frequency spectrum, there was a clear spike at 50 Hz.
+
+After filtering, the baseline became flat, the 50 Hz spike was removed, and the P wave, R peak, and T wave became clearly visible.
+
+## 6. Trade-off of aggressive filtering
+
+Filtering too aggressively can damage the real ECG signal. For example, if the high-pass cutoff is too high, the ST segment can get distorted. If the low-pass cutoff is too low, the R peak becomes smaller and rounded.
+
+So the goal is not to remove everything. The goal is to remove noise while protecting the medical information in the signal.
+
+## Conclusion
+
+Different noises need different filters. A notch filter removes 50 Hz mains noise, and a 0.5 to 40 Hz band-pass filter removes baseline wander and muscle noise while keeping the ECG useful for monitoring.
