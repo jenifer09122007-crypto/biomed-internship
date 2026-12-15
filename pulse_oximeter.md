@@ -32,7 +32,7 @@ R = (AC_red / DC_red) / (AC_infrared / DC_infrared)
 
 Then it converts R into SpO2 using a calibration curve made from experimental data. A higher R means lower SpO2.
 
-## Reasons behind wrong readinngs
+## Reasons behind wrong readings
 
 ### Nail polish
 Dark nail polish absorbs or blocks the light before it reaches the detector, so the measured light does not represent blood absorption correctly.
