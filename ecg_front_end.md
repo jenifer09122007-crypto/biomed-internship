@@ -1,5 +1,5 @@
 # ECG Front-End Amplifier Simulation
-
+![ECG front end circuit](ecg_front_end.png)
 ## Aim
 
 To simulate a differential amplifier front-end for an ECG signal in Falstad and show gain and common-mode rejection.
