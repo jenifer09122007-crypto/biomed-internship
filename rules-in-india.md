@@ -12,10 +12,10 @@ In India, medical devices are regulated by CDSCO, the Central Drugs Standard Con
 
 | Class | Risk Level | Meaning | Example Device |
 | --- | --- | --- | --- |
-| Class A | Low risk | Simple devices with very low risk to the patient | Surgical dressing / thermometer |
-| Class B | Low to moderate risk | Devices with moderate risk, often measuring or supporting the body | Blood pressure monitor / hypodermic needle |
-| Class C | Moderate to high risk | Devices that can cause serious harm if they fail | Patient monitor / ventilator |
-| Class D | High risk | Life-supporting or implantable devices where failure can cause death | Implantable pacemaker / heart valve |
+| Class A | Low risk | Simple devices with very low risk to the patient | Surgical dressing |
+| Class B | Low to moderate risk | Devices with moderate risk, often measuring or supporting the body | Blood pressure monitor |
+| Class C | Moderate to high risk | Devices that can cause serious harm if they fail | Patient monitor |
+| Class D | High risk | Life-supporting or implantable devices where failure can cause death | Implantable pacemaker |
 
 As the class increases from A to D, the testing, documentation, and approval become stricter.
 
