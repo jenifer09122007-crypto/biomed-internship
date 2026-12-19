@@ -17,6 +17,11 @@ A biomaterial is a material used inside or in contact with the body for a medica
 | UHMWPE | Hip and knee joint bearing surface, acetabular cup liner | Chemically inert with very low friction and wear, so it causes minimal tissue reaction |
 | PVC | IV tubes, blood bags, oxygen masks, catheters | Medical-grade PVC is flexible and generally tolerated for short-term external and fluid contact use, though plasticizers are a concern for long-term use |
 
+## Sources
+- OpenStax Anatomy and Physiology - Bone tissue and hydroxyapatite
+- StatPearls - Biomaterials and biocompatibility
+- FDA - Medical device materials and biocompatibility
+  
 ## Conclusion
 No single biomaterial is best for everything. Metals like titanium and stainless steel give strength, polymers like PEEK, silicone and UHMWPE give flexibility and low wear, and hydroxyapatite helps bone bonding. Selecting the right biomaterial depends on the application and how the body will react to it.
 
