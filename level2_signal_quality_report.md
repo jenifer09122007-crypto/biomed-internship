@@ -53,9 +53,3 @@ Next time, I would add a filter to remove motion noise. When I move my hand, the
 ## 8. Conclusion
 My monitor now checks signal quality first, and gives alarm only when needed. This makes it safer and more reliable.
 
-### Copy Panra Report - End
-
-
-Paste pannittu, `[Un Peru Inga Podu]` edathula un peru ah mattum podu, aprom `Commit changes` ah click pannidu.
-
-*Mudinjiducha? Sollu machan, Level 2 mudinjidum!*
